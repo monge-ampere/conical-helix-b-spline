@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} · 冯玮</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        tags: 'ams'
+      },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="site-header">
+      <p class="site-kicker">Technical blog · CAD geometry</p>
+      <h1><a href="{{ '/' | relative_url }}">{{ page.title }}</a></h1>
+      <p class="site-subtitle">{{ page.subtitle }}</p>
+      <p class="site-meta">{{ page.author }} · {{ page.date }}</p>
+    </header>
+    <article class="post">
+      {{ content }}
+    </article>
+    <footer class="site-footer">
+      <p>本文记录解析圆锥螺旋线的样条逼近研究。图、公式和复现脚本随源代码提供。</p>
+    </footer>
+  </main>
+</body>
+</html>
+

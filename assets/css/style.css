@@ -1,0 +1,96 @@
+:root {
+  --ink: #202124;
+  --muted: #5f6368;
+  --rule: #d9dde3;
+  --link: #1a5fb4;
+  --paper: #ffffff;
+  --code: #f5f7fa;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #f4f6f8;
+  font-family: Georgia, "Noto Serif CJK SC", "Noto Serif", serif;
+  line-height: 1.82;
+}
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 3.5rem 2rem 4rem;
+  background: var(--paper);
+  min-height: 100vh;
+}
+.site-header {
+  padding-bottom: 1.6rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--rule);
+}
+.site-kicker, .site-meta {
+  color: var(--muted);
+  letter-spacing: .06em;
+  font-size: .88rem;
+}
+.site-header h1 {
+  font-size: clamp(1.8rem, 4vw, 2.65rem);
+  line-height: 1.25;
+  margin: .25rem 0 .45rem;
+}
+.site-header h1 a { color: var(--ink); text-decoration: none; }
+.site-subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.06rem;
+}
+.post h1 { display: none; }
+.post h2 {
+  margin-top: 2.3rem;
+  padding-bottom: .25rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.45rem;
+}
+.post h3 { margin-top: 1.7rem; font-size: 1.15rem; }
+.post a { color: var(--link); }
+.post img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.3rem auto;
+  border: 1px solid var(--rule);
+}
+.post table {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.1rem 0;
+  font-size: .94rem;
+}
+.post th, .post td {
+  border-bottom: 1px solid var(--rule);
+  padding: .45rem .65rem;
+  white-space: nowrap;
+  text-align: left;
+}
+.post th { background: #f7f9fb; }
+.post pre {
+  overflow-x: auto;
+  padding: 1rem;
+  background: var(--code);
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  font-size: .88rem;
+}
+.post code { font-family: "DejaVu Sans Mono", monospace; }
+.site-footer {
+  color: var(--muted);
+  border-top: 1px solid var(--rule);
+  margin-top: 3rem;
+  padding-top: 1rem;
+  font-size: .88rem;
+}
+@media (max-width: 680px) {
+  .page { padding: 2rem 1rem 3rem; }
+  body { font-size: .98rem; }
+}
+
