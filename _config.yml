@@ -2,8 +2,8 @@ title: "圆锥螺旋线的结构化三次 B-spline 逼近"
 description: "从解析先验分段到混合重数规划的圆锥螺旋线样条逼近技术博客"
 lang: zh-CN
 # 用户名.github.io 仓库保持为空。项目仓库请改成 "/仓库名"。
-url: ""
-baseurl: ""
+url: "https://monge-ampere.github.io"
+baseurl: "/conical-helix-b-spline"
 markdown: kramdown
 kramdown:
   input: GFM
