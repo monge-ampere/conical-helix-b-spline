@@ -24,7 +24,21 @@
       <p class="site-kicker">Technical blog · CAD geometry</p>
       <h1><a href="{{ '/' | relative_url }}">{{ page.title }}</a></h1>
       <p class="site-subtitle">{{ page.subtitle }}</p>
-      <p class="site-meta">{{ page.author }} · {{ page.date }}</p>
+      
+<p class="site-meta">{{ page.author }} · {{ page.date }}</p>
+{% if page.email or page.github %}
+<p class="site-meta site-contact">
+  {% if page.email %}
+    <a href="mailto:{{ page.email | escape }}">{{ page.email | escape }}</a>
+  {% endif %}
+  {% if page.email and page.github %}
+    <span> · </span>
+  {% endif %}
+  {% if page.github %}
+    <a href="{{ page.github | escape }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+  {% endif %}
+</p>
+{% endif %}
     </header>
     <article class="post">
       {{ content }}
