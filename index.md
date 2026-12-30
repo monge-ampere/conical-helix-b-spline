@@ -4,6 +4,8 @@ title: "圆锥螺旋线的结构化三次 B-spline 逼近"
 subtitle: "解析先验分段、自由控制点拟合与混合重数规划"
 description: "圆锥螺旋线三次非有理 B-spline 逼近：解析导数界、非均匀分段、加权最小二乘、节点重数动态规划与同参数全域误差认证。"
 author: "冯玮（Wei Feng）"
+email: "weifeng@stu.ouc.edu.cn"
+github: "https://github.com/monge-ampere"
 date: "2026-12"
 permalink: /
 ---
