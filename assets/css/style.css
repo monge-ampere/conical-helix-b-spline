@@ -89,6 +89,21 @@ body {
   padding-top: 1rem;
   font-size: .88rem;
 }
+
+.site-contact {
+  margin-top: .35rem;
+  letter-spacing: 0;
+}
+
+.site-contact a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.site-contact a:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
 @media (max-width: 680px) {
   .page { padding: 2rem 1rem 3rem; }
   body { font-size: .98rem; }
