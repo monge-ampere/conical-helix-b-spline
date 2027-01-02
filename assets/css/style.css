@@ -42,7 +42,14 @@ body {
   color: var(--muted);
   font-size: 1.06rem;
 }
-.post h1 { display: none; }
+/* Article section headings must remain visible. */
+.post h1 {
+  display: block;
+  margin-top: 2.3rem;
+  padding-bottom: .25rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.45rem;
+}
 .post h2 {
   margin-top: 2.3rem;
   padding-bottom: .25rem;
@@ -89,23 +96,7 @@ body {
   padding-top: 1rem;
   font-size: .88rem;
 }
-
-.site-contact {
-  margin-top: .35rem;
-  letter-spacing: 0;
-}
-
-.site-contact a {
-  color: var(--muted);
-  text-decoration: none;
-}
-
-.site-contact a:hover {
-  color: var(--link);
-  text-decoration: underline;
-}
 @media (max-width: 680px) {
   .page { padding: 2rem 1rem 3rem; }
   body { font-size: .98rem; }
 }
-
